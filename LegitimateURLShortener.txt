@@ -1,5 +1,5 @@
 ﻿! Title: ➗ Actually Legitimate URL Shortener Tool
-! Version: 06December2026v2
+! Version: 07December2026v1
 ! Expires: 12 hours
 ! Description: In a world dominated by bitLy, adfLy, and several thousand other malware cover-up tools, this list reduces the length of URLs in a much more legitimate and transparent manner. Essentially, it automatically removes unnecessary ?/& values from the URLs, making them easier to copy from the URL bar and pasting elsewhere as links. Enjoy.
 ! Homepage: https://github.com/DandelionSprout/adfilt/discussions/163
@@ -5721,6 +5721,11 @@ ref=liberalcurrents.com$doc,removeparam=ref
 ! https://github.com/DandelionSprout/adfilt/discussions/163#discussioncomment-20148775
 ||opentable.com^$doc,removeparam=avt
 ||opentable.com^$doc,removeparam=corrid
+
+! https://x•com/X/status/1234567890123456789?a=AbCdEfGhIjKlMnOpQrStU&s=19 (Added by X's "Copy link" share button; 07/12/2026)
+! Note: kept specific to the "/status" path, like the "t" entry above
+.com/*/status/$doc,removeparam=a,domain=twitter.com|x.com
+.com/*/status/$doc,removeparam=s,domain=twitter.com|x.com
 
 !#if !env_mobile
 ! 🖥️ ——— Entries mostly dedicated to maximising image sizes (thus poorly suited for phones) ——— 🖥️ !
