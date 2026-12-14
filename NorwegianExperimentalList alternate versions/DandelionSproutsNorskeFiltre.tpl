@@ -1,6 +1,6 @@
 ﻿﻿! Title: 🏔️ Dandelion Sprouts nordiske filtre for ryddigere nettsider
 # Title 🇬🇧: Dandelion Sprout's Nordic filters for tidier websites
-# Last modified: 28November2026v1-Deprecated
+# Last modified: 13December2026v1-Deprecated
 : expires = 18 hours
 # Lisens   Licence: https://github.com/DandelionSprout/adfilt/blob/master/LICENSE.md
 # Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md
@@ -18,6 +18,7 @@
 # 🇫🇴：Strika lýsingarrammur og staðhaldarar
 # 🇬🇱：Piĳaĳuq saqqĳaaqtittĳjutinik puuksanik ammalu iniksanginnik
 # ❄️：Váldá eret reklámarámmaid ja sajádagaid
+# ❄️🇸：Uvhtieh reklaamemierien
 # 🇬🇧：Ads and leftovers removal entries   Hiding-type rules
 # — — — — — — — — — — — — — — — — —
 # 🇳🇴：Oppføringer for minst 3 nettsteder
@@ -781,6 +782,7 @@
 # https://github.com/ryanbr/fanboy-adblock/issues/1468
 # https://github.com/easylist/easylist/issues/12067#issuecomment-1132797711
 # https://github.com/easylist/easylist/issues/20085
+# https://github.com/easylist/easylist/issues/26637
 # ★★★ Caused by «Fanboy's Enhanced Blocking List» ★★★
 # https://github.com/DandelionSprout/adfilt/discussions/779#discussioncomment-5962141
 +d vg.no
