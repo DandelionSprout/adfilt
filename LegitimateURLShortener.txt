@@ -5727,6 +5727,22 @@ ref=liberalcurrents.com$doc,removeparam=ref
 .com/*/status/$doc,removeparam=a,domain=twitter.com|x.com
 .com/*/status/$doc,removeparam=s,domain=twitter.com|x.com
 
+! Parameters below are already removed by AdGuard's URL Tracking filter (also shipped in uBlock Origin) and by ClearURLs (14/12/2026)
+! https://www•tiktok•com/@tiktok/video/7000000000000000000?_t=8abCdEfGhIj&_r=1 ("_r" was already covered)
+||tiktok.com^$doc,removeparam=_t
+! https://www•youtube•com/watch?v=dQw4w9WgXcQ&pp=ygUJcmljayByb2xs (Added to videos opened from search results)
+||youtube.com^$doc,removeparam=pp
+! https://www•linkedin•com/feed/update/urn:li:activity:7000000000000000000/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BAbCdEfGh
+||linkedin.com^$doc,removeparam=lipi
+! https://www•linkedin•com/jobs/view/1234567890/?refId=AbCdEf%3D%3D&trackingId=GhIjKl%3D%3D ("refId" was already covered)
+||linkedin.com^$doc,removeparam=trackingId
+! https://detail•tmall•com/item•htm?id=1234567890&ali_trackid=2:mm_0000_0000_0000:1700000000000_000_000
+||tmall.com^$doc,removeparam=ali_trackid
+! https://item•taobao•com/item•htm?id=1234567890&pvid=00000000-0000-0000-0000-000000000000
+||taobao.com^$doc,removeparam=pvid
+! https://weibo•com/1234567890/AbCdEfGhI?weibo_id=1234567890
+||weibo.$doc,removeparam=weibo_id
+
 !#if !env_mobile
 ! 🖥️ ——— Entries mostly dedicated to maximising image sizes (thus poorly suited for phones) ——— 🖥️ !
 ! https://sproutsluckycorner•files•wordpress•com/2019/12/ring-fit-adventure-smoothies-1•png?w=600 (Shows the actual raw image instead of a promotion page; 25/11/2020)
