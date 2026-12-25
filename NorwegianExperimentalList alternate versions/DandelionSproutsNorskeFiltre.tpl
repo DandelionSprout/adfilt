@@ -1,6 +1,6 @@
 ﻿﻿! Title: 🏔️ Dandelion Sprouts nordiske filtre for ryddigere nettsider
 # Title 🇬🇧: Dandelion Sprout's Nordic filters for tidier websites
-# Last modified: 17December2026v1-Deprecated
+# Last modified: 24December2026v1-Deprecated
 : expires = 18 hours
 # Lisens   Licence: https://github.com/DandelionSprout/adfilt/blob/master/LICENSE.md
 # Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md
@@ -1306,6 +1306,14 @@
 -d idj.no
 :  1.14.61.188
 -d trafikkskoleapp.no
+# Places where you probably don't want to run into any problems regardless of which other lists are enabled
++d kommune.no
++d helsenorge.no
++d nav.no
++d altinn.no
++d idporten.no
++d 3dsecure.no
++d difi.no
 # 🇬🇧：Intended for Adblock Plus
 +d prosent.no
 +d tv2.no
